@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "devcontainer",
+      "displayName": "Dev Container",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${hostSystemName}"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "devcontainer",
+      "configurePreset": "devcontainer"
+    }
+  ]
+}

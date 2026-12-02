@@ -1,0 +1,26 @@
+{
+  "name": "Student Management System C++ Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "..",
+    "target": "devcontainer", 
+  },
+  "image": "student-management-system-devcontainer:latest",
+  "mounts": [
+    "source=sch_mgnt_sys_vol,target=/mnt/sch_mgnt_sys_vol,type=volume"
+  ],
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools"
+      ],
+      "settings": {
+        "cmake.configurePreset": "devcontainer",
+        "cmake.buildPreset": "devcontainer",
+        "cmake.configureOnOpen": true
+      }
+    }
+  }
+}
