@@ -40,6 +40,7 @@ int main() {
                 std::cin >> grade;
                 std::cout << "Attendance: ";
                 std::cin >> attendance;
+                
                 system.addStudent(StudentEntity::Student(
                     rollNo, firstName, lastName, grade, attendance));
                 break;
