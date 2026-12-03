@@ -1,49 +1,79 @@
 #include <iostream>
 #include <string>
 
-
-
+#include "student.h"
+#include "student_management.h"
 
 int main() {
     int choice;
-    Student student();
+    StudentManagement::StudentManagementSystem system;
 
-std::cout << "\nWelcome to the Student Management System!\n";
-          << "----------------------------------------\n";
-          << "1. Add Student\n";
-          << "2. Display All Students\n";
-          << "3. Search Student\n";
-          << "4. Update Student\n";
-          << "5. Delete Student\n";
-          << "6. Exit\n";
-          << "----------------------------------------\n";
-          << "Please enter your choice: ";
-st::cin >> choice;
+    do {
+        std::cout << "\nWelcome to the Student Management System!\n"
+                  << "----------------------------------------\n"
+                  << "1. Add Student\n"
+                  << "2. Display All Students\n"
+                  << "3. Search Student\n"
+                  << "4. Update Student\n"
+                  << "5. Delete Student\n"
+                  << "6. Exit\n"
+                  << "----------------------------------------\n"
+                  << "Please enter your choice: ";
+        std::cin >> choice;
 
-switch(choice){
-    case 1:
-        // Call addStudent() function
-        student.addStudent();
-        break;
-        case2:
-        // Call displayAllStudents() function
-        break:
-        case3:
-        // Call searchStudent() function
-        break:
-        case4:
-        // Call updateStudent() function
-        break
-        case5:
-        // Call deleteStudent() function
-        break
-        case6:
-        std::cout << "Exiting the program. Goodbye!\n";
-        break;
-        default:
-        std::cout << "Invalid choice. Please try again.\n";
-        break;
-}
+        switch (choice) {
+            case 1: {
+                int rollNo;
+                std::string firstName;
+                std::string lastName;
+                std::string grade;
+                double attendance;
+                std::cout << "Roll number: ";
+                std::cin >> rollNo;
+                std::cout << "First name: ";
+                std::cin >> firstName;
+                std::cout << "Last name: ";
+                std::cin >> lastName;
+                std::cout << "Grade: ";
+                std::cin >> grade;
+                std::cout << "Attendance: ";
+                std::cin >> attendance;
+                system.addStudent(StudentEntity::Student(
+                    rollNo, firstName, lastName, grade, attendance));
+                break;
+            }
+            case 2:
+                system.displayAllStudents();
+                break;
+            case 3: {
+                int rollNo;
+                std::cout << "Roll number: ";
+                std::cin >> rollNo;
+                system.searchStudent(rollNo);
+                break;
+            }
+            case 4: {
+                int rollNo;
+                std::cout << "Roll number: ";
+                std::cin >> rollNo;
+                system.updateStudent(rollNo);
+                break;
+            }
+            case 5: {
+                int rollNo;
+                std::cout << "Roll number: ";
+                std::cin >> rollNo;
+                system.deleteStudent(rollNo);
+                break;
+            }
+            case 6:
+                std::cout << "Exiting the program. Goodbye!\n";
+                break;
+            default:
+                std::cout << "Invalid choice. Please try again.\n";
+                break;
+        }
+    } while (choice != 6);
 
     return 0;
 }
