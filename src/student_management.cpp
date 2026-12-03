@@ -9,43 +9,47 @@
 
 namespace entity = StudentEntity;
 
-//Business logic
-//Manages student records
-namespace StudentManagement
-{
-// Function to add a new student to the system
-void StudentManagementSystem::addStudent(const entity::Student &student) {
+// Business logic
+// Manages student records
+namespace StudentManagement {
+  // Function to add a new student to the system
+  void StudentManagementSystem::addStudent(const entity::Student &student) {
   // Check if the student with the same roll number already exists
-  for (const entity::Student &existing_student : students) {
-    if (existing_student.getRollNo() == student.getRollNo()) {
-      std::cout << "Student with roll number " << student.getRollNo()
-                << " already exists." << std::endl;
+  for (const entity::Student &existing_student : students) 
+  {
+    if (existing_student.getRollNo() == student.getRollNo()) 
+    {
+      std::cout << "\n\033[31mRoll no unavailable!\033[0m\n"
+                << "Student with roll number " 
+                << student.getRollNo()
+                << " already exists.\n";
       return;
     }
   }
-  // students.push_back(student); // Add the student to the vector
-  students.emplace_back(student); // Add the student to the vector
-  saveToFile(student);            // Save the student to file
-  saveToDatabase(student);        // Save the student to database
+  students.emplace_back(student);  // Add the student to the vector
+  saveToFile(student);             // Save the student to file
+  saveToDatabase(student);         // Save the student to database
 }
 
-        //Saves the student to a file
+// Saves the student to a file
 void StudentManagementSystem::saveToFile(const entity::Student &student) const {
   std::ofstream outStream;
   outStream.open("students.txt", std::ios::app);
-  if (!outStream) {
+  if (!outStream) 
+  {
     std::cerr << "Error opening file for saving.\n";
     return;
   }
-  outStream << student.getRollNo() << "," << student.getFirstName() << ","
-            << student.getLastName() << "," << student.getGrade() << ","
+  outStream << student.getRollNo() << "," 
+            << student.getFirstName() << ","
+            << student.getLastName() << "," 
+            << student.getGrade() << ","
             << student.getAttendance() << "\n";
-
-  std::cout << "Student saved successfully!\n";
   outStream.close();
+  std::cout << "\n\033[32mStudent added successfully!\033[0m\n";
 }
 
-        //Save the student to a database
+// Save the student to a database
 void StudentManagementSystem::saveToDatabase(
     const entity::Student &student) const {}
 
@@ -113,18 +117,26 @@ entity::Student StudentManagementSystem::getLastStudentRegistered() const {
 }
 
 entity::Student StudentManagementSystem::getStudentWithHighestAttendance() const {
-  if (students.empty()) return entity::Student();
+  if (students.empty()) {
+    return entity::Student();
+  }
   return *std::max_element(students.begin(), students.end(),
-      [](const entity::Student &left, const entity::Student &right) {
-        return left.getAttendance() < right.getAttendance();
-      });
+                           [](const entity::Student &left,
+                              const entity::Student &right) {
+                             return left.getAttendance() <
+                                    right.getAttendance();
+                           });
 }
 
 entity::Student StudentManagementSystem::getStudentWithLowestAttendance() const {
-  if (students.empty()) return entity::Student();
+  if (students.empty()) {
+    return entity::Student();
+  }
   return *std::min_element(students.begin(), students.end(),
-      [](const entity::Student &left, const entity::Student &right) {
-        return left.getAttendance() < right.getAttendance();
-      });
+                           [](const entity::Student &left,
+                              const entity::Student &right) {
+                             return left.getAttendance() <
+                                    right.getAttendance();
+                           });
 }
-}
+}  // namespace StudentManagement

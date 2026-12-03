@@ -20,9 +20,11 @@ int main() {
                   << "----------------------------------------\n"
                   << "Please enter your choice: ";
         std::cin >> choice;
+        std::cout << "\n";
 
         switch (choice) {
-            case 1: {
+            case 1: 
+            {
                 int rollNo;
                 std::string firstName;
                 std::string lastName;
@@ -38,6 +40,7 @@ int main() {
                 std::cin >> grade;
                 std::cout << "Attendance: ";
                 std::cin >> attendance;
+                
                 system.addStudent(StudentEntity::Student(
                     rollNo, firstName, lastName, grade, attendance));
                 break;
