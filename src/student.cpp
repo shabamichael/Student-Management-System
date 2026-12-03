@@ -1,4 +1,3 @@
-//#include "../include/student/student.h"
 #include "student.h"
 #include <iostream>
 #include <string>
@@ -7,9 +6,6 @@
 //Student Data model
 namespace StudentEntity
 {
-    // Default constructor
-    Student::Student() : rollNo(0), fname(""), lname(""), grade(""), attendance(0.0) {}
-
     // Parameterized constructor
     Student::Student(int r, const std::string& fn, const std::string& ln, const std::string& g, double a):
         rollNo{ r }, fname{ fn }, lname{ ln }, grade{ g }, attendance{ a } {
