@@ -13,5 +13,14 @@
       "name": "devcontainer",
       "configurePreset": "devcontainer"
     }
+  ],
+  "testPresets": [
+    {
+      "name": "devcontainer",
+      "configurePreset": "devcontainer",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
   ]
 }

@@ -5,7 +5,7 @@
 
 namespace validation
 {
-double getValidFloat();
+double getValidFloat(const std::string& prompt);
 }
 
 #endif

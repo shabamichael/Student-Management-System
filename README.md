@@ -12,6 +12,22 @@ cmake --preset devcontainer
 cmake --build --preset devcontainer
 ```
 
+Run the unit tests with:
+
+```sh
+ctest --preset devcontainer --output-on-failure
+```
+
+Tests use GoogleTest; CMake uses an installed package when available and
+otherwise fetches GoogleTest during configuration.
+
+To build and run only one test target:
+
+```sh
+cmake --build --preset devcontainer --target student_tests
+ctest --test-dir build/$(uname -s) -R '^student_tests$' --output-on-failure
+```
+
 Run the program with:
 
 ```sh
