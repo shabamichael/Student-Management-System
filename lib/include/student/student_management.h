@@ -1,31 +1,37 @@
+
 #ifndef STUDENT_MANAGEMENT_H
 #define STUDENT_MANAGEMENT_H
 
 #include <string>
-#include "student.h"
 #include <vector>
+
+#include "student.h"
 
 namespace entity = StudentEntity;
 
-//Business logic
-//Manages student records
+// Business logic
+// Manages student records
 namespace StudentManagement
 {
     class StudentManagementSystem
     {
     public:
+
         StudentManagementSystem() = default;
 
         // Adds a new student to the system
         void addStudent(const entity::Student& student);
 
-		//Saves the student to a file
+        // Collects and validates student input
+        entity::Student getStudentInput();
+
+        // Saves the student to a file
         void saveToFile(const entity::Student& student) const;
 
-        //Save the student to a database
-		void saveToDatabase(const entity::Student& student) const;
+        // Saves the student to a database
+        void saveToDatabase(const entity::Student& student) const;
 
-        // Displays all students in the system
+        // Displays all students
         void displayAllStudents() const;
 
         // Searches for a student by roll number
@@ -34,10 +40,10 @@ namespace StudentManagement
         // Updates student information
         void updateStudent(int rollNo);
 
-        // Deletes a student from the system
+        // Deletes a student
         void deleteStudent(int rollNo);
 
-        // Gets the total count of students
+        // Gets the total number of students
         int getTotalStudentCount() const;
 
         // Gets the last student registered
@@ -50,6 +56,7 @@ namespace StudentManagement
         entity::Student getStudentWithLowestAttendance() const;
 
     private:
+
         std::vector<entity::Student> students;
     };
 }

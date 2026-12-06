@@ -1,14 +1,17 @@
-#include <iostream>
-#include <string>
 
-#include "student.h"
+#include <iostream>
+#include <limits>
+
 #include "student_management.h"
 
-int main() {
-    int choice;
+int main()
+{
     StudentManagement::StudentManagementSystem system;
 
-    do {
+    int choice = 0;
+
+    do
+    {
         std::cout << "\nWelcome to the Student Management System!\n"
                   << "----------------------------------------\n"
                   << "1. Add Student\n"
@@ -19,63 +22,128 @@ int main() {
                   << "6. Exit\n"
                   << "----------------------------------------\n"
                   << "Please enter your choice: ";
-        std::cin >> choice;
-        std::cout << "\n";
 
-        switch (choice) {
-            case 1: 
+        if (!(std::cin >> choice))
+        {
+            std::cout << "Invalid input. Please enter a number.\n";
+
+            std::cin.clear();
+            std::cin.ignore(
+                std::numeric_limits<std::streamsize>::max(), '\n');
+
+            continue;
+        }
+
+        // Remove remaining characters from the input line.
+        std::cin.ignore(
+            std::numeric_limits<std::streamsize>::max(), '\n');
+
+        switch (choice)
+        {
+            case 1:
             {
-                int rollNo;
-                std::string firstName;
-                std::string lastName;
-                std::string grade;
-                double attendance;
-                std::cout << "Roll number: ";
-                std::cin >> rollNo;
-                std::cout << "First name: ";
-                std::cin >> firstName;
-                std::cout << "Last name: ";
-                std::cin >> lastName;
-                std::cout << "Grade: ";
-                std::cin >> grade;
-                std::cout << "Attendance: ";
-                std::cin >> attendance;
-                
-                system.addStudent(StudentEntity::Student(
-                    rollNo, firstName, lastName, grade, attendance));
+                try
+                {
+                    // Input and validation are handled inside
+                    // StudentManagementSystem.
+                    StudentEntity::Student student =
+                        system.getStudentInput();
+
+                    system.addStudent(student);
+                }
+                catch (const std::exception& exception)
+                {
+                    std::cerr << "Error: " << exception.what() << '\n';
+                }
+
                 break;
             }
+
             case 2:
+            {
                 system.displayAllStudents();
                 break;
-            case 3: {
+            }
+
+            case 3:
+            {
                 int rollNo;
-                std::cout << "Roll number: ";
-                std::cin >> rollNo;
+
+                std::cout << "Enter student roll number: ";
+
+                if (!(std::cin >> rollNo))
+                {
+                    std::cout << "Invalid roll number.\n";
+                    std::cin.clear();
+                    std::cin.ignore(
+                        std::numeric_limits<std::streamsize>::max(), '\n');
+                    break;
+                }
+
+                std::cin.ignore(
+                    std::numeric_limits<std::streamsize>::max(), '\n');
+
                 system.searchStudent(rollNo);
                 break;
             }
-            case 4: {
+
+            case 4:
+            {
                 int rollNo;
-                std::cout << "Roll number: ";
-                std::cin >> rollNo;
+
+                std::cout << "Enter student roll number: ";
+
+                if (!(std::cin >> rollNo))
+                {
+                    std::cout << "Invalid roll number.\n";
+                    std::cin.clear();
+                    std::cin.ignore(
+                        std::numeric_limits<std::streamsize>::max(), '\n');
+                    break;
+                }
+
+                std::cin.ignore(
+                    std::numeric_limits<std::streamsize>::max(), '\n');
+
                 system.updateStudent(rollNo);
                 break;
             }
-            case 5: {
+
+            case 5:
+            {
                 int rollNo;
-                std::cout << "Roll number: ";
-                std::cin >> rollNo;
+
+                std::cout << "Enter student roll number: ";
+
+                if (!(std::cin >> rollNo))
+                {
+                    std::cout << "Invalid roll number.\n";
+                    std::cin.clear();
+                    std::cin.ignore(
+                        std::numeric_limits<std::streamsize>::max(), '\n');
+                    break;
+                }
+
+                std::cin.ignore(
+                    std::numeric_limits<std::streamsize>::max(), '\n');
+
                 system.deleteStudent(rollNo);
                 break;
             }
+
             case 6:
+            {
                 std::cout << "Exiting the program. Goodbye!\n";
                 break;
+            }
+
             default:
+            {
                 std::cout << "Invalid choice. Please try again.\n";
                 break;
+            }
         }
+
     } while (choice != 6);
 
     return 0;

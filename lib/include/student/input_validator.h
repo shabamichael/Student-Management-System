@@ -1,7 +1,9 @@
+
 #ifndef INPUT_VALIDATOR_H
 #define INPUT_VALIDATOR_H
 
-#include <string>
+#include <concepts>
+#include "exceptions.h"
 
 namespace validation
 {
