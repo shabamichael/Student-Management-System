@@ -13,6 +13,8 @@ add_executable(student_management_system
     src/student.cpp
     src/student_management.cpp
     src/database.cpp
+     src/input_validator.cpp
+    src/exceptions.cpp
 )
 
 # Header directory

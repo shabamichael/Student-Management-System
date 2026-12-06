@@ -14,7 +14,8 @@
     "vscode": {
       "extensions": [
         "ms-vscode.cpptools",
-        "ms-vscode.cmake-tools"
+        "ms-vscode.cmake-tools",
+        "xaver.clang-format"
       ],
       "settings": {
         "cmake.configurePreset": "devcontainer",
