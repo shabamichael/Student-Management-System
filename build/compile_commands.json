@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/workspaces/Student Management System/build/fresh-linux",
+  "command": "/usr/bin/c++ -I\"/workspaces/Student Management System/lib/include\" -I\"/workspaces/Student Management System/lib/include/student\" -std=gnu++23 -o CMakeFiles/student_management_system.dir/src/main.cpp.o -c \"/workspaces/Student Management System/src/main.cpp\"",
+  "file": "/workspaces/Student Management System/src/main.cpp",
+  "output": "CMakeFiles/student_management_system.dir/src/main.cpp.o"
+},
+{
+  "directory": "/workspaces/Student Management System/build/fresh-linux",
+  "command": "/usr/bin/c++ -I\"/workspaces/Student Management System/lib/include\" -I\"/workspaces/Student Management System/lib/include/student\" -std=gnu++23 -o CMakeFiles/student_management_system.dir/src/student.cpp.o -c \"/workspaces/Student Management System/src/student.cpp\"",
+  "file": "/workspaces/Student Management System/src/student.cpp",
+  "output": "CMakeFiles/student_management_system.dir/src/student.cpp.o"
+},
+{
+  "directory": "/workspaces/Student Management System/build/fresh-linux",
+  "command": "/usr/bin/c++ -I\"/workspaces/Student Management System/lib/include\" -I\"/workspaces/Student Management System/lib/include/student\" -std=gnu++23 -o CMakeFiles/student_management_system.dir/src/student_management.cpp.o -c \"/workspaces/Student Management System/src/student_management.cpp\"",
+  "file": "/workspaces/Student Management System/src/student_management.cpp",
+  "output": "CMakeFiles/student_management_system.dir/src/student_management.cpp.o"
+},
+{
+  "directory": "/workspaces/Student Management System/build/fresh-linux",
+  "command": "/usr/bin/c++ -I\"/workspaces/Student Management System/lib/include\" -I\"/workspaces/Student Management System/lib/include/student\" -std=gnu++23 -o CMakeFiles/student_management_system.dir/src/database.cpp.o -c \"/workspaces/Student Management System/src/database.cpp\"",
+  "file": "/workspaces/Student Management System/src/database.cpp",
+  "output": "CMakeFiles/student_management_system.dir/src/database.cpp.o"
+}
+]

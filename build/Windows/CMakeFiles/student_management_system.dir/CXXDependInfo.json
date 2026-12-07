@@ -1,0 +1,27 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/homelab/Dev/C++/Student Management System/build/Windows",
+	"dir-cur-src" : "C:/homelab/Dev/C++/Student Management System",
+	"dir-top-bld" : "C:/homelab/Dev/C++/Student Management System/build/Windows",
+	"dir-top-src" : "C:/homelab/Dev/C++/Student Management System",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/homelab/Dev/C++/Student Management System/build/Windows/CMakeFiles/student_management_system.dir",
+	"sources" : 
+	{
+		"CMakeFiles/student_management_system.dir/src/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/homelab/Dev/C++/Student Management System/src/main.cpp"
+		}
+	}
+}

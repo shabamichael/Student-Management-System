@@ -23,18 +23,17 @@ int main()
                   << "----------------------------------------\n"
                   << "Please enter your choice: ";
 
+        // Invalid inputs scenario
+        // discard character from the input stream
         if (!(std::cin >> choice))
         {
             std::cout << "Invalid input. Please enter a number.\n";
-
             std::cin.clear();
             std::cin.ignore(
                 std::numeric_limits<std::streamsize>::max(), '\n');
-
             continue;
         }
 
-        // Remove remaining characters from the input line.
         std::cin.ignore(
             std::numeric_limits<std::streamsize>::max(), '\n');
 

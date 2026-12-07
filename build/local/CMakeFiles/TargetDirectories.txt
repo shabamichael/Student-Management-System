@@ -1,0 +1,3 @@
+/workspaces/Student Management System/build/local/CMakeFiles/student_management_system.dir
+/workspaces/Student Management System/build/local/CMakeFiles/edit_cache.dir
+/workspaces/Student Management System/build/local/CMakeFiles/rebuild_cache.dir

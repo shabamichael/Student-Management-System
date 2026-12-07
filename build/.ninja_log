@@ -1,0 +1,9 @@
+# ninja log v7
+63	3546	8179268170995615	CMakeFiles/student_management_system.dir/src/main.cpp.obj	52977dd3fc4e2a6a
+3548	4526	8179268205840704	student_management_system.exe	362bb7dfc99910da
+17	557	8179318572054357	CMakeFiles/student_management_system.dir/src/main.cpp.obj.ddi	c71844d82cc09485
+559	716	8179318578884681	CMakeFiles/student_management_system.dir/CXX.dd	3e36337d2f19cea0
+559	716	8179318578884681	CMakeFiles/student_management_system.dir/CXXModules.json	3e36337d2f19cea0
+559	716	8179318578884681	CMakeFiles/student_management_system.dir/src/main.cpp.obj.modmap	3e36337d2f19cea0
+728	4416	8179318579150497	CMakeFiles/student_management_system.dir/src/main.cpp.obj	102afdb0d56c3314
+4417	4886	8179318616039719	student_management_system.exe	8aae0823c007eda4
