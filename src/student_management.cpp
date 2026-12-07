@@ -54,7 +54,6 @@ namespace
         while (true)
         {
             T value = readNumber<T>(prompt);
-
             try
             {
                 return validator.getValidDataType(value, min, max);
@@ -79,7 +78,6 @@ namespace
             {
                 return value;
             }
-
             std::cout << "\033[31mInput cannot be empty. Try again.\033[0m\n";
         }
     }
@@ -134,7 +132,6 @@ namespace StudentManagement
                           << "Student with roll number "
                           << student.getRollNo()
                           << " already exists.\n";
-
                 return;
             }
         }
@@ -142,7 +139,7 @@ namespace StudentManagement
         students.emplace_back(student);
 
         saveToFile(student);
-        saveToDatabase(student);
+        //saveToDatabase(student);
 
         std::cout << "\n\033[32mStudent added to the system successfully!\033[0m\n";
     }
