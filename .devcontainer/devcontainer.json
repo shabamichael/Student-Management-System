@@ -15,7 +15,8 @@
       "extensions": [
         "ms-vscode.cpptools",
         "ms-vscode.cmake-tools",
-        "xaver.clang-format"
+        "xaver.clang-format",
+        "austin.code-gnu-global"
       ],
       "settings": {
         "cmake.configurePreset": "devcontainer",
