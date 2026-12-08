@@ -6,7 +6,8 @@
 
 int main()
 {
-    StudentManagement::StudentManagementSystem system;
+    Database database("database/students.db");
+    StudentManagement::StudentManagementSystem system(database);
 
     int choice = 0;
 

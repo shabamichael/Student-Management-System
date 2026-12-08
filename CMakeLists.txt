@@ -8,6 +8,7 @@ project(StudentManagementSystem
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+#SQLite package dependency
 find_package(SQLite3 REQUIRED)
 
 # Create executable # Add source to this project's executable.
