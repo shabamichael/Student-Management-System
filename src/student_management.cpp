@@ -100,7 +100,7 @@ namespace StudentManagement
         : database(getDefaultDatabase())
     {}
 
-    StudentManagementSystem::StudentManagementSystem(Database& db)
+    StudentManagementSystem::StudentManagementSystem(DatabaseInterface& db)
         : database(db)
     {}
 

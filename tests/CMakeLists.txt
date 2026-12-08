@@ -1,3 +1,4 @@
+#Find the GTest package, falling back to FetchContent
 find_package(GTest QUIET)
 
 if(NOT GTest_FOUND)
@@ -10,9 +11,12 @@ if(NOT GTest_FOUND)
     FetchContent_MakeAvailable(googletest)
 endif()
 
+#Define the test executables
 add_executable(student_tests
     student_tests.cpp
     student_management_tests.cpp
+    database_mock_tests.cpp
+    
     ${PROJECT_SOURCE_DIR}/src/student.cpp
     ${PROJECT_SOURCE_DIR}/src/student_management.cpp
     ${PROJECT_SOURCE_DIR}/src/database.cpp
@@ -26,7 +30,13 @@ target_include_directories(student_tests
     ${PROJECT_SOURCE_DIR}/lib/include/student
 )
 
-target_link_libraries(student_tests PRIVATE GTest::gtest_main SQLite::SQLite3)
+#Link it with GoogleTest and SQLite
+target_link_libraries(student_tests PRIVATE 
+    GTest::gtest_main 
+    GTest::gmock 
+    SQLite::SQLite3
+)
 
+#Register GTest for CTest
 include(GoogleTest)
 gtest_discover_tests(student_tests)

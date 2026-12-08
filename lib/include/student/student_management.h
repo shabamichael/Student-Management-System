@@ -20,7 +20,7 @@ namespace StudentManagement
     public:
 
         StudentManagementSystem();
-        explicit StudentManagementSystem(Database& db);
+        explicit StudentManagementSystem(DatabaseInterface& db);
 
         // Adds a new student to the system
         void addStudent(const entity::Student& student);
@@ -59,7 +59,7 @@ namespace StudentManagement
         entity::Student getStudentWithLowestAttendance() const;
 
     private:
-        Database& database;
+        DatabaseInterface& database;
         std::vector<entity::Student> students;
     };
 }
