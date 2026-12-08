@@ -1,29 +1,26 @@
-
 #ifndef DATABASE_H
 #define DATABASE_H
 
 #include <sqlite3.h>
 #include <string>
+#include "student.h"
 
-class Database
-{
+class Database {
 private:
     sqlite3* db = nullptr;
 
 public:
-    explicit Database(const std::string& filename);
+    explicit Database(const std::string& dbFileName);
 
     ~Database();
 
-    Database(const Database&) = delete;
-    Database& operator=(const Database&) = delete;
+    bool isConnected() const noexcept;
 
-    bool connect();
-    void disconnect();
+    bool executeFile(const std::string& filename);
 
-    bool createTables();
+    sqlite3* getConnection() const noexcept;
 
-    sqlite3* getConnection() const;
+    bool saveStudent(const StudentEntity::Student& student);
 };
 
 #endif

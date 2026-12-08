@@ -2,6 +2,7 @@
 #include "student_management.h"
 #include "input_validator.h"
 #include "exceptions.h"
+#include "database.h"
 
 #include <algorithm>
 #include <fstream>
@@ -86,6 +87,23 @@ namespace
 namespace StudentManagement
 {
 
+    namespace
+    {
+        Database& getDefaultDatabase()
+        {
+            static Database database("database/students.db");
+            return database;
+        }
+    }
+
+    StudentManagementSystem::StudentManagementSystem()
+        : database(getDefaultDatabase())
+    {}
+
+    StudentManagementSystem::StudentManagementSystem(Database& db)
+        : database(db)
+    {}
+
     // Collects and validates student information.
     entity::Student StudentManagementSystem::getStudentInput()
     {
@@ -139,9 +157,16 @@ namespace StudentManagement
         students.emplace_back(student);
 
         saveToFile(student);
-        //saveToDatabase(student);
-
-        std::cout << "\n\033[32mStudent added to the system successfully!\033[0m\n";
+        
+        // Save student to SQLite
+        if (saveToDatabase(student))
+        {
+            std::cout << "Student saved successfully!\n";
+            std::cout << "\n\033[32mStudent added to the system successfully!\033[0m\n";
+        } else 
+        {
+            std::cout << "Unable to save student.\n";
+        }
     }
 
 
@@ -170,11 +195,22 @@ namespace StudentManagement
     }
 
 
-    // TODO: Implement SQLite database insertion here.
-    void StudentManagementSystem::saveToDatabase(
+    bool StudentManagementSystem::saveToDatabase(
         const entity::Student& student) const
     {
-        (void)student;
+        if (!database.isConnected())
+        {
+            std::cerr << "Could not connect to the database.\n";
+            return false;
+        }
+
+        if (!database.executeFile("database/schema.sql"))
+        {
+            std::cerr << "Database initialization failed.\n";
+            return false;
+        }
+
+        return database.saveStudent(student);
     }
 
 

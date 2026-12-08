@@ -6,6 +6,8 @@
 #include <vector>
 
 #include "student.h"
+#include "database.h"
+
 
 namespace entity = StudentEntity;
 
@@ -17,7 +19,8 @@ namespace StudentManagement
     {
     public:
 
-        StudentManagementSystem() = default;
+        StudentManagementSystem();
+        explicit StudentManagementSystem(Database& db);
 
         // Adds a new student to the system
         void addStudent(const entity::Student& student);
@@ -29,7 +32,7 @@ namespace StudentManagement
         void saveToFile(const entity::Student& student) const;
 
         // Saves the student to a database
-        void saveToDatabase(const entity::Student& student) const;
+        bool saveToDatabase(const entity::Student& student) const;
 
         // Displays all students
         void displayAllStudents() const;
@@ -56,7 +59,7 @@ namespace StudentManagement
         entity::Student getStudentWithLowestAttendance() const;
 
     private:
-
+        Database& database;
         std::vector<entity::Student> students;
     };
 }
