@@ -37,6 +37,8 @@ target_link_libraries(student_management_system
 target_compile_features(student_management_system PUBLIC cxx_std_23)
 
 include(CTest)
+enable_testing()
+
 
 if(BUILD_TESTING)
     add_subdirectory(tests)
