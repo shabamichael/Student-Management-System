@@ -1,8 +1,0 @@
-# ninja log v5
-123	1933	1796326806226020600	CMakeFiles/student_management_system.dir/src/database.cpp.o	29beac3476a549db
-1331	1920	1796327546618626100	student_management_system	2eff03dbaec44992
-106	1978	1796326806256648400	CMakeFiles/student_management_system.dir/src/main.cpp.o	bfaf2865241cc1cb
-111	2121	1796326806392677900	CMakeFiles/student_management_system.dir/src/student.cpp.o	2289b11ceeed2893
-97	1311	1796327546051558600	CMakeFiles/student_management_system.dir/src/student_management.cpp.o	43c9e948fd9486d3
-120	591	1796569500028248200	build.ninja	7e605c5e9681d01f
-36	114	0	clean	a31eedcededa8236

@@ -1,3 +1,0 @@
-C:/homelab/Dev/C++/Student Management System/build/Windows/CMakeFiles/student_management_system.dir
-C:/homelab/Dev/C++/Student Management System/build/Windows/CMakeFiles/edit_cache.dir
-C:/homelab/Dev/C++/Student Management System/build/Windows/CMakeFiles/rebuild_cache.dir

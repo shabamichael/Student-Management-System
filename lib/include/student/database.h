@@ -2,17 +2,12 @@
 #define DATABASE_H
 
 #include <sqlite3.h>
-#include <string>
+#include <vector>
+#include "database_interface.h"
 #include "student.h"
 
-class DatabaseInterface {
-public:
-    virtual ~DatabaseInterface() = default;
 
-    virtual bool isConnected() const noexcept = 0;
-    virtual bool executeFile(const std::string& filename) = 0;
-    virtual bool saveStudent(const StudentEntity::Student& student) = 0;
-};
+
 
 class Database : public DatabaseInterface {
 private:
@@ -30,6 +25,8 @@ public:
     sqlite3* getConnection() const noexcept;
 
     bool saveStudent(const StudentEntity::Student& student) override;
+
+    std::vector<StudentEntity::Student> displayAllStudents() const override;
 };
 
 #endif
