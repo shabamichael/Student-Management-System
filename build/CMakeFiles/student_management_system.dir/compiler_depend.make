@@ -15,6 +15,7 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/c++/13/bits/basic_string.tcc \
   /usr/include/c++/13/bits/char_traits.h \
   /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
   /usr/include/c++/13/bits/concept_check.h \
   /usr/include/c++/13/bits/cpp_type_traits.h \
   /usr/include/c++/13/bits/cxxabi_forced.h \
@@ -22,6 +23,7 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/c++/13/bits/exception.h \
   /usr/include/c++/13/bits/exception_defines.h \
   /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fstream.tcc \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
@@ -51,14 +53,18 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/c++/13/bits/ranges_util.h \
   /usr/include/c++/13/bits/refwrap.h \
   /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/sstream.tcc \
   /usr/include/c++/13/bits/std_abs.h \
   /usr/include/c++/13/bits/stl_algobase.h \
+  /usr/include/c++/13/bits/stl_bvector.h \
   /usr/include/c++/13/bits/stl_construct.h \
   /usr/include/c++/13/bits/stl_function.h \
   /usr/include/c++/13/bits/stl_iterator.h \
   /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
   /usr/include/c++/13/bits/stl_iterator_base_types.h \
   /usr/include/c++/13/bits/stl_pair.h \
+  /usr/include/c++/13/bits/stl_uninitialized.h \
+  /usr/include/c++/13/bits/stl_vector.h \
   /usr/include/c++/13/bits/streambuf.tcc \
   /usr/include/c++/13/bits/streambuf_iterator.h \
   /usr/include/c++/13/bits/string_view.tcc \
@@ -66,6 +72,7 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/c++/13/bits/uses_allocator.h \
   /usr/include/c++/13/bits/uses_allocator_args.h \
   /usr/include/c++/13/bits/utility.h \
+  /usr/include/c++/13/bits/vector.tcc \
   /usr/include/c++/13/cctype \
   /usr/include/c++/13/cerrno \
   /usr/include/c++/13/clocale \
@@ -84,6 +91,7 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/c++/13/ext/numeric_traits.h \
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/fstream \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/ios \
   /usr/include/c++/13/iosfwd \
@@ -93,6 +101,7 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/c++/13/numbers \
   /usr/include/c++/13/ostream \
   /usr/include/c++/13/pstl/pstl_config.h \
+  /usr/include/c++/13/sstream \
   /usr/include/c++/13/stdexcept \
   /usr/include/c++/13/streambuf \
   /usr/include/c++/13/string \
@@ -101,6 +110,7 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/c++/13/tuple \
   /usr/include/c++/13/type_traits \
   /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/vector \
   /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
@@ -178,8 +188,10 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \
@@ -196,7 +208,9 @@ CMakeFiles/student_management_system.dir/src/database.cpp.o: /workspaces/Student
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
-  /workspaces/Student\ Management\ System/lib/include/student/database.h
+  /workspaces/Student\ Management\ System/lib/include/student/database.h \
+  /workspaces/Student\ Management\ System/lib/include/student/database_interface.h \
+  /workspaces/Student\ Management\ System/lib/include/student/student.h
 
 CMakeFiles/student_management_system.dir/src/exceptions.cpp.o: /workspaces/Student\ Management\ System/src/exceptions.cpp \
   /usr/include/alloca.h \
@@ -667,6 +681,7 @@ CMakeFiles/student_management_system.dir/src/main.cpp.o: /workspaces/Student\ Ma
   /usr/include/locale.h \
   /usr/include/pthread.h \
   /usr/include/sched.h \
+  /usr/include/sqlite3.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
@@ -752,6 +767,8 @@ CMakeFiles/student_management_system.dir/src/main.cpp.o: /workspaces/Student\ Ma
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /workspaces/Student\ Management\ System/lib/include/student/database.h \
+  /workspaces/Student\ Management\ System/lib/include/student/database_interface.h \
   /workspaces/Student\ Management\ System/lib/include/student/student.h \
   /workspaces/Student\ Management\ System/lib/include/student/student_management.h
 
@@ -1087,6 +1104,7 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
   /usr/include/locale.h \
   /usr/include/pthread.h \
   /usr/include/sched.h \
+  /usr/include/sqlite3.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
@@ -1175,14 +1193,12 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /workspaces/Student\ Management\ System/lib/include/exceptions.h \
+  /workspaces/Student\ Management\ System/lib/include/student/database.h \
+  /workspaces/Student\ Management\ System/lib/include/student/database_interface.h \
   /workspaces/Student\ Management\ System/lib/include/student/input_validator.h \
   /workspaces/Student\ Management\ System/lib/include/student/student.h \
   /workspaces/Student\ Management\ System/lib/include/student/student_management.h
 
-
-/usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h:
-
-/usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h:
 
 /usr/include/c++/13/pstl/glue_algorithm_defs.h:
 
@@ -1190,29 +1206,13 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/bits/ranges_algobase.h:
 
-/usr/include/c++/13/bits/fstream.tcc:
-
-/usr/include/c++/13/bits/codecvt.h:
-
 /usr/include/c++/13/bits/algorithmfwd.h:
 
 /usr/include/c++/13/algorithm:
 
-/usr/include/c++/13/vector:
-
 /usr/include/c++/13/limits:
 
-/usr/include/c++/13/bits/vector.tcc:
-
-/usr/include/c++/13/bits/stl_vector.h:
-
 /workspaces/Student\ Management\ System/src/main.cpp:
-
-/usr/include/c++/13/sstream:
-
-/usr/include/c++/13/bits/stl_uninitialized.h:
-
-/workspaces/Student\ Management\ System/src/input_validator.cpp:
 
 /usr/include/c++/13/bits/enable_special_members.h:
 
@@ -1221,6 +1221,8 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 /workspaces/Student\ Management\ System/lib/include/exceptions.h:
 
 /workspaces/Student\ Management\ System/src/exceptions.cpp:
+
+/workspaces/Student\ Management\ System/lib/include/student/database_interface.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h:
 
@@ -1239,6 +1241,10 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h:
 
@@ -1306,17 +1312,35 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h:
+/usr/include/x86_64-linux-gnu/bits/locale.h:
 
-/usr/include/c++/13/compare:
+/usr/include/x86_64-linux-gnu/bits/types/wint_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/floatn-common.h:
+
+/usr/include/x86_64-linux-gnu/gnu/stubs.h:
+
+/usr/include/x86_64-linux-gnu/bits/endian.h:
+
+/usr/include/x86_64-linux-gnu/bits/cpu-set.h:
+
+/usr/include/x86_64-linux-gnu/bits/byteswap.h:
+
+/workspaces/Student\ Management\ System/src/student.cpp:
+
+/usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h:
 
 /usr/include/c++/13/bits/stl_construct.h:
 
 /usr/include/c++/13/bits/stl_algobase.h:
 
+/usr/include/c++/13/cstdlib:
+
 /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
 
 /usr/include/c++/13/bits/refwrap.h:
+
+/usr/include/c++/13/bits/fstream.tcc:
 
 /usr/include/c++/13/debug/debug.h:
 
@@ -1326,13 +1350,13 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/bits/ostream_insert.h:
 
-/usr/include/x86_64-linux-gnu/bits/cpu-set.h:
-
 /usr/include/c++/13/bits/stl_algo.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
 
 /usr/include/c++/13/cstddef:
+
+/usr/include/c++/13/vector:
 
 /usr/include/c++/13/bits/invoke.h:
 
@@ -1342,15 +1366,13 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/bits/allocator.h:
 
-/usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h:
+/usr/include/c++/13/sstream:
 
-/usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h:
+/usr/include/c++/13/bits/locale_classes.h:
 
-/usr/include/c++/13/bits/ptr_traits.h:
+/usr/include/ctype.h:
 
-/usr/include/alloca.h:
-
-/usr/include/c++/13/bits/stl_iterator_base_types.h:
+/usr/include/c++/13/bits/iterator_concepts.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
 
@@ -1368,15 +1390,15 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/wchar.h:
 
+/usr/include/c++/13/bits/codecvt.h:
+
+/usr/include/c++/13/bits/stl_vector.h:
+
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h:
 
 /usr/include/c++/13/bits/ios_base.h:
 
 /usr/include/c++/13/bits/move.h:
-
-/usr/include/c++/13/bits/basic_string.tcc:
-
-/usr/include/c++/13/bit:
 
 /usr/include/x86_64-linux-gnu/sys/single_threaded.h:
 
@@ -1406,19 +1428,7 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/iosfwd:
 
-/usr/include/c++/13/bits/stl_iterator_base_funcs.h:
-
-/usr/include/asm-generic/errno.h:
-
 /usr/include/c++/13/cwchar:
-
-/usr/include/x86_64-linux-gnu/bits/uintn-identity.h:
-
-/usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
-
-/usr/include/c++/13/streambuf:
-
-/usr/include/c++/13/bits/exception.h:
 
 /usr/include/c++/13/bits/ranges_util.h:
 
@@ -1426,23 +1436,23 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/bits/hash_bytes.h:
 
-/usr/include/c++/13/bits/iterator_concepts.h:
+/usr/include/alloca.h:
+
+/usr/include/c++/13/bit:
+
+/usr/include/c++/13/bits/basic_string.tcc:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h:
+
+/usr/include/c++/13/bits/ptr_traits.h:
 
 /usr/include/x86_64-linux-gnu/bits/time64.h:
 
 /usr/include/c++/13/bits/basic_ios.h:
 
 /workspaces/Student\ Management\ System/src/database.cpp:
-
-/usr/include/c++/13/fstream:
-
-/usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h:
-
-/usr/include/c++/13/bits/charconv.h:
-
-/usr/include/c++/13/bits/stl_pair.h:
-
-/usr/include/c++/13/cstdio:
 
 /usr/include/c++/13/bits/localefwd.h:
 
@@ -1468,6 +1478,14 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/string:
 
+/usr/include/x86_64-linux-gnu/bits/uintn-identity.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
+
+/usr/include/c++/13/streambuf:
+
+/usr/include/c++/13/bits/exception.h:
+
 /usr/include/c++/13/optional:
 
 /usr/include/c++/13/bits/istream.tcc:
@@ -1492,6 +1510,16 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/bits/functexcept.h:
 
+/usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h:
+
+/usr/include/c++/13/bits/charconv.h:
+
+/usr/include/c++/13/cstdio:
+
+/usr/include/c++/13/bits/stl_pair.h:
+
+/usr/include/c++/13/fstream:
+
 /usr/include/c++/13/ios:
 
 /usr/include/c++/13/bits/ranges_base.h:
@@ -1502,11 +1530,25 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/features-time64.h:
 
+/usr/include/x86_64-linux-gnu/bits/endianness.h:
+
+/usr/include/c++/13/bits/basic_string.h:
+
 /usr/include/stdc-predef.h:
 
-/usr/include/c++/13/bits/locale_classes.h:
+/usr/include/asm-generic/errno.h:
 
-/usr/include/ctype.h:
+/usr/include/c++/13/bits/stl_iterator_base_funcs.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h:
+
+/usr/include/c++/13/compare:
+
+/usr/include/c++/13/bits/stl_iterator_base_types.h:
+
+/workspaces/Student\ Management\ System/src/input_validator.cpp:
+
+/usr/include/c++/13/bits/stl_uninitialized.h:
 
 /usr/include/c++/13/bits/std_abs.h:
 
@@ -1526,6 +1568,8 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/bits/utility.h:
 
+/usr/include/c++/13/bits/vector.tcc:
+
 /usr/include/c++/13/clocale:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h:
@@ -1539,8 +1583,6 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
 
 /usr/include/c++/13/ext/numeric_traits.h:
-
-/usr/include/c++/13/cstdlib:
 
 /usr/include/c++/13/debug/assertions.h:
 
@@ -1588,9 +1630,9 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/c++/13/typeinfo:
 
-/usr/include/c++/13/bits/streambuf.tcc:
-
 /usr/include/c++/13/bits/max_size_type.h:
+
+/usr/include/c++/13/bits/streambuf.tcc:
 
 /usr/include/endian.h:
 
@@ -1608,34 +1650,14 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: /workspac
 
 /usr/include/sqlite3.h:
 
-/usr/include/c++/13/bits/basic_string.h:
-
-/usr/include/x86_64-linux-gnu/bits/endianness.h:
-
 /usr/include/stdlib.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
-
-/usr/include/x86_64-linux-gnu/asm/errno.h:
-
-/workspaces/Student\ Management\ System/src/student.cpp:
-
-/usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h:
-
-/usr/include/x86_64-linux-gnu/bits/byteswap.h:
-
-/usr/include/x86_64-linux-gnu/gnu/stubs.h:
-
-/usr/include/x86_64-linux-gnu/bits/endian.h:
+/usr/include/x86_64-linux-gnu/bits/errno.h:
 
 /usr/include/c++/13/exception:
 
 /usr/include/wctype.h:
 
-/usr/include/x86_64-linux-gnu/bits/errno.h:
+/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/wint_t.h:
-
-/usr/include/x86_64-linux-gnu/bits/floatn-common.h:
-
-/usr/include/x86_64-linux-gnu/bits/locale.h:
+/usr/include/x86_64-linux-gnu/asm/errno.h:

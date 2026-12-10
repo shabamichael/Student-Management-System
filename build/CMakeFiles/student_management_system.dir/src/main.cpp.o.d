@@ -160,4 +160,7 @@ CMakeFiles/student_management_system.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /workspaces/Student\ Management\ System/lib/include/student/student.h
+ /workspaces/Student\ Management\ System/lib/include/student/student.h \
+ /workspaces/Student\ Management\ System/lib/include/student/database.h \
+ /usr/include/sqlite3.h \
+ /workspaces/Student\ Management\ System/lib/include/student/database_interface.h

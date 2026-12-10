@@ -1,8 +1,0 @@
-[
-{
-  "directory": "C:/homelab/Dev/C++/Student Management System/build/Windows",
-  "command": "\"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++latest -MDd -Zi @CMakeFiles\\student_management_system.dir\\src\\main.cpp.obj.modmap /FoCMakeFiles\\student_management_system.dir\\src\\main.cpp.obj /FdCMakeFiles\\student_management_system.dir\\ /FS -c \"C:\\homelab\\Dev\\C++\\Student Management System\\src\\main.cpp\"",
-  "file": "C:/homelab/Dev/C++/Student Management System/src/main.cpp",
-  "output": "C:/homelab/Dev/C++/Student Management System/build/Windows/CMakeFiles/student_management_system.dir/src/main.cpp.obj"
-}
-]

@@ -139,7 +139,7 @@ namespace StudentManagement
     }
 
 
-    // Adds a student after checking for duplicate roll numbers.
+    //1. Adds a student after checking for duplicate roll numbers.
     void StudentManagementSystem::addStudent(const entity::Student& student)
     {
         for (const entity::Student& existingStudent : students)
@@ -194,7 +194,7 @@ namespace StudentManagement
         }
     }
 
-
+    // Saves a student to sqlite db.
     bool StudentManagementSystem::saveToDatabase(
         const entity::Student& student) const
     {
@@ -213,8 +213,7 @@ namespace StudentManagement
         return database.saveStudent(student);
     }
 
-
-    // Displays all registered students.
+    // 2. Displays all registered students.
     void StudentManagementSystem::displayAllStudents() const
     {
         if (students.empty())
@@ -222,9 +221,7 @@ namespace StudentManagement
             std::cout << "\nNo students registered.\n";
             return;
         }
-
         std::cout << "\n========== Registered Students ==========\n";
-
         for (const entity::Student& student : students)
         {
             std::cout << "Roll number: " << student.getRollNo()

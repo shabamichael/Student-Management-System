@@ -127,12 +127,16 @@ CMakeFiles/student_management_system.dir/src/student_management.cpp.o: \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
  /workspaces/Student\ Management\ System/lib/include/student/student.h \
+ /workspaces/Student\ Management\ System/lib/include/student/database.h \
+ /usr/include/sqlite3.h \
+ /workspaces/Student\ Management\ System/lib/include/student/database_interface.h \
  /workspaces/Student\ Management\ System/lib/include/student/input_validator.h \
  /workspaces/Student\ Management\ System/lib/include/exceptions.h \
  /usr/include/c++/13/stdexcept /usr/include/c++/13/exception \
  /usr/include/c++/13/bits/exception_ptr.h \
  /usr/include/c++/13/bits/cxxabi_init_exception.h \
  /usr/include/c++/13/typeinfo /usr/include/c++/13/bits/nested_exception.h \
+ /workspaces/Student\ Management\ System/lib/include/student/database.h \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algo.h \
  /usr/include/c++/13/bits/algorithmfwd.h \
  /usr/include/c++/13/bits/stl_heap.h \
