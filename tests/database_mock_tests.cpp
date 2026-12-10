@@ -56,3 +56,42 @@ TEST(DatabaseMockTest, SchemaFailureSkipsSave) {
 
     EXPECT_FALSE(management.saveToDatabase(student));
 }
+
+//Mock test: Return a list of students
+TEST(DatabaseMockTest, ReturnAllStudents)
+{
+    MockDatabase mockDatabase;
+    std::vector<StudentEntity::Student> expectedStudents
+    
+    {
+        {1, "Ada", "Adaku", "A", 95.0},
+        {2, "Grace", "Gracefully", "B", 88.0},
+        {3, "Katherine", "Kathy", "A", 92.0}
+    };
+
+    EXPECT_CALL(mockDatabase, displayAllStudents())
+        .Times(1)
+        .WillOnce(testing::Return(expectedStudents));
+
+    const auto students = mockDatabase.displayAllStudents();
+    ASSERT_EQ(students.size(), 3);
+
+    EXPECT_EQ(students[0].getFirstName(), "Ada");
+    EXPECT_EQ(students[1].getFirstName(), "Grace");
+    EXPECT_EQ(students[2].getFirstName(), "Katherine");
+}
+
+
+//Test an empty student list
+TEST(MockDatabaseTest , ReturnEmptyStudentList)
+{
+    MockDatabase mockDatabase;
+
+    EXPECT_CALL(mockDatabase, displayAllStudents())
+        .Times(1)
+        .WillOnce(testing::Return(
+            std::vector<StudentEntity::Student>{}
+        ));
+    const auto students = mockDatabase.displayAllStudents();
+    EXPECT_TRUE(students.empty());
+}
