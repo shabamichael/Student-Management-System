@@ -10,6 +10,8 @@
 #include <sstream>
 #include <string>
 #include <vector>
+#include <optional>
+
 
 namespace entity = StudentEntity;
 
@@ -238,21 +240,20 @@ namespace StudentManagement
     // Searches for a student using their roll number.
     void StudentManagementSystem::searchStudent(int rollNo) const
     {
-        for (const entity::Student& student : students)
-        {
-            if (student.getRollNo() == rollNo)
+        const auto student = database.findStudentByRollNo(int rollNo);
+        
+            if (student.has_value())
             {
                 std::cout << "\n========== Student Found ==========\n"
-                          << "Roll number: " << student.getRollNo()
-                          << "\nName: " << student.getFirstName()
-                          << " " << student.getLastName()
-                          << "\nGrade: " << student.getGrade()
-                          << "\nAttendance: " << student.getAttendance()
+                          << "Roll number: " << student->getRollNo()
+                          << "\nName: " << student->getFirstName()
+                          << " " << student->getLastName()
+                          << "\nGrade: " << student->getGrade()
+                          << "\nAttendance: " << student->getAttendance()
                           << "%\n";
-
                 return;
             }
-        }
+        
 
         std::cout << "\nStudent with roll number "
                   << rollNo << " not found.\n";
