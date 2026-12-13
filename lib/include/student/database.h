@@ -27,6 +27,9 @@ public:
     bool saveStudent(const StudentEntity::Student& student) override;
 
     std::vector<StudentEntity::Student> displayAllStudents() const override;
+
+    std::optional<StudentEntity::Student>findStudentByRollNo(int rollNo) const override ;
+
 };
 
 #endif

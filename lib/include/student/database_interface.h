@@ -4,6 +4,7 @@
 #include <string>
 #include <vector>
 #include "student.h"
+#include <optional>
 
 class DatabaseInterface {
 public:
@@ -13,6 +14,7 @@ public:
     virtual bool executeFile(const std::string& filename) = 0;
     virtual bool saveStudent(const StudentEntity::Student& student) = 0;
     virtual std::vector<StudentEntity::Student> displayAllStudents() const = 0;
+    virtual std::optional<StudentEntity::Student>findStudentByRollNo(int rollNo) const =0;
 };
 
 #endif

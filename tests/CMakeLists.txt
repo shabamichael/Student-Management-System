@@ -28,6 +28,8 @@ target_include_directories(student_tests
     PRIVATE
     ${PROJECT_SOURCE_DIR}/lib/include
     ${PROJECT_SOURCE_DIR}/lib/include/student
+    ${PROJECT_SOURCE_DIR}/lib/include/database
+    ${PROJECT_SOURCE_DIR}/tests/mocks
 )
 
 #Link it with GoogleTest and SQLite
@@ -39,4 +41,6 @@ target_link_libraries(student_tests PRIVATE
 
 #Register GTest for CTest
 include(GoogleTest)
-gtest_discover_tests(student_tests)
+gtest_discover_tests(student_tests
+    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}
+)

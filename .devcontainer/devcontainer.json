@@ -1,10 +1,6 @@
 {
   "name": "Student Management System C++ Dev Container",
-  "build": {
-    "dockerfile": "Dockerfile",
-    "context": "..",
-    "target": "devcontainer", 
-  },
+ 
   "image": "student-management-system-devcontainer:latest",
   "mounts": [
     "source=sch_mgnt_sys_vol,target=/mnt/sch_mgnt_sys_vol,type=volume"

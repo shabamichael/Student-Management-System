@@ -194,3 +194,50 @@ bool Database::saveStudent(const StudentEntity::Student& student)
 
     return students;
 }
+
+
+    std::optional<StudentEntity::Student>findStudentByRollNo(int rollNo) const 
+    {
+        const char* sql = 
+        "SELECT rollNo, fName, lName, grade, attendance"
+        "FROM students WHERE rollNo = ?;";
+
+        sqlite3_stmt* stmt = nullptr;
+        int result = sqlite3_prepare_v2(
+            db,
+            sql,
+            -1,
+            &stmt,
+            nullptr
+        );
+
+        if(result != SQLITE_OK)
+        {
+            std::cerr << "Failed to prepare query: "
+                      << sqlite3_errmsg(db) << '\n';
+            return std::nullopt;
+        }
+
+        sqlite3_bind_int(stmt, 1, rollNo);
+
+        std::optional<StudentEntity::Student> student;
+
+    if (sqlite3_step(stmt) == SQLITE_ROW)
+    {
+        student.emplace(
+            sqlite3_column_int(stmt, 0),
+            reinterpret_cast<const char*>(
+                sqlite3_column_text(stmt, 1)),
+            reinterpret_cast<const char*>(
+                sqlite3_column_text(stmt, 2)),
+            reinterpret_cast<const char*>(
+                sqlite3_column_text(stmt, 3)),
+            sqlite3_column_double(stmt, 4)
+        );
+    }
+
+    sqlite3_finalize(stmt);
+
+    return student;
+
+    }
